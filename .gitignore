@@ -1,0 +1,14 @@
+.env
+node_modules/
+.venv/
+venv/
+ssgivenv/
+ssgienv/
+__pycache__/
+*.pyc
+*.pyo
+db.sqlite3
+media/
+ETRSS-1_MSS_0465_0094_20200109_L2B_20200110222018.xml
+shape_file.zip
+node_modules
